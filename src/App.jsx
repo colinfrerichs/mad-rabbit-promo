@@ -58,7 +58,6 @@ function App() {
           trigger: panel,
           scroller,
           start: "top top",
-          pin: true,
           pinSpacing: true,
           scrub: true,
           anticipatePin: 1,
@@ -124,8 +123,7 @@ function App() {
     },
     {
       header: "About Us",
-      content:
-        "The Mad Rabbit team is driven by a shared love of innovative fabrication & imaginative design. With a dose of madness, we blend custom builds with bold design to create stand-out pieces that are both iconic and provocative...",
+      content: `The Mad Rabbit team is driven by a shared love of innovative fabrication & imaginative design. With a dose of madness, we blend custom builds with bold design to create stand-out pieces that are both iconic and provocative. \nFrom brand marketed pop ups to limited-run builds to film set style props and scenic, every piece is built by hand with quality materials and a sharp eye for detail — no gimmicks, just solid work. We pride ourselves on our craft: staying curious, clever, and just a little unhinged.`,
     },
   ];
 
